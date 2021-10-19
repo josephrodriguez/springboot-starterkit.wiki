@@ -42,6 +42,7 @@ GET http://localhost:8080/api/documents
         "sortingPriority": 1
     }
 ]
+```
 
 > ## POST
 
@@ -74,5 +75,73 @@ Content-Type: application/json
   "fromDate": "2019-01-01",
   "toDate": null,
   "sortingPriority": 2
+}
+```
+
+> ## PUT
+
+**Request:**
+
+```
+PUT http://localhost:8080/api/documents/698832009
+Content-Type: application/json
+
+
+{
+    "code": "698832009",
+    "codeListCode": "ZIB003",
+    "source": "ZIB",
+    "displayValue": "Blaastemperatuur",
+    "longDescription": "",
+    "fromDate": "2019-01-01T00:00:00.000+00:00",
+    "toDate": null,
+    "sortingPriority": null
+}
+```
+
+**Response:**
+```
+{
+    "code": "698832009",
+    "codeListCode": "ZIB003",
+    "source": "ZIB",
+    "displayValue": "Blaastemperatuur",
+    "longDescription": "",
+    "fromDate": "2019-01-01T00:00:00.000+00:00",
+    "toDate": null,
+    "sortingPriority": null
+}
+```
+
+> ## DELETE - All
+
+**REquest:**
+```
+DELETE http://localhost:8080/api/documents/
+```
+
+**Response:**
+```
+200
+```
+
+> ## DELETE - By code
+
+**Request:**
+```
+DELETE http://localhost:8080/api/documents/698832009
+```
+
+**Response:**
+```
+{
+    "code": "698832009",
+    "codeListCode": "ZIB003",
+    "source": "ZIB",
+    "displayValue": "Blaastemperatuur",
+    "longDescription": "",
+    "fromDate": "2019-01-01T00:00:00.000+00:00",
+    "toDate": null,
+    "sortingPriority": null
 }
 ```
