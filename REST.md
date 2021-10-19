@@ -21,7 +21,7 @@ GET http://localhost:8080/api/documents/271636001
 }
 ```
 
-> ## GET - Query
+> ## GET - All
 
 **Request:**
 ```
@@ -42,3 +42,37 @@ GET http://localhost:8080/api/documents
         "sortingPriority": 1
     }
 ]
+
+> ## POST
+
+**Request:**
+```
+POST http://localhost:8080/api/documents/
+Content-Type: application/json
+
+{
+  "code": "415945006",
+  "codeListCode": "ZIB003",
+  "source": "ZIB",
+  "displayValue": "Orale temperatuur (onder de tong)",
+  "longDescription": "",
+  "fromDate": "2019-01-01",
+  "toDate": null,
+  "sortingPriority": 2
+}
+
+```
+
+**Response:**
+```
+{
+  "code": "415945006",
+  "codeListCode": "ZIB003",
+  "source": "ZIB",
+  "displayValue": "Orale temperatuur (onder de tong)",
+  "longDescription": "",
+  "fromDate": "2019-01-01",
+  "toDate": null,
+  "sortingPriority": 2
+}
+```
