@@ -1,6 +1,4 @@
-## Run
-
-- **IntelliJ IDEA 2021.2.2:**
+> **IntelliJ IDEA 2021.2.2:**
 
 The setup configuration file can be found on `.run\LearningSpringBootApplication.run.xml`:
 
@@ -18,7 +16,7 @@ The setup configuration file can be found on `.run\LearningSpringBootApplication
 </component>
 ```
 
-- **Docker**
+> **Docker**
 
 Download and run with Docker image from [Docker Hub](https://hub.docker.com/repository/docker/josephrodriguez/learning-spring-boot):
 
@@ -26,7 +24,7 @@ Download and run with Docker image from [Docker Hub](https://hub.docker.com/repo
 docker run -p 8080:8080 josephrodriguez/learning-spring-boot
 ```
 
-- **docker-compose**
+> **Docker compose**
 
 ```
 docker-compose up
