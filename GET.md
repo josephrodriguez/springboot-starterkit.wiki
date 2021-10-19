@@ -1,4 +1,4 @@
-## GET
+## Search by code
 
 **Request:**
 ```
@@ -19,7 +19,7 @@ GET http://localhost:8080/api/documents/271636001
 }
 ```
 
-> ## GET
+> ## Query for all
 
 **Request:**
 ```
