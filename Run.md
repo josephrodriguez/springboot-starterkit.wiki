@@ -1,4 +1,4 @@
-> ## **IntelliJ IDEA 2021.2.2:**
+> ## **IntelliJ IDEA 2021.2.2**
 
 The setup configuration file can be found on `.run\LearningSpringBootApplication.run.xml`:
 
