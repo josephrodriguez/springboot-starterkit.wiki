@@ -1,4 +1,6 @@
-## Search
+The application uses an embedded Tomcat server running on Docker container. The default port is 8080.
+
+## GET - Search
 
 **Request:**
 ```
@@ -19,7 +21,7 @@ GET http://localhost:8080/api/documents/271636001
 }
 ```
 
-> ## Query
+> ## GET - Query
 
 **Request:**
 ```
