@@ -14,11 +14,13 @@ At this moment we have only this JPA entity model to persist on H2 database memo
 
 > ## Lombok Annotations
 
-* @NoArgsConstructor
-* @AllArgsConstructor
+* **@NoArgsConstructor**: Will generate a constructor with no parameters. If this is not possible (because of final fields), a compiler error will result instead.
+
+* **@AllArgsConstructor**: Generates a constructor with one parameter for each field in your class. Fields marked with @NonNull result in null checks on those parameters.
+
 * **@Builder**: This annotation produces complex builder APIs for our class.
 
-* @Data
+* **@Data**: A convenient shortcut annotation that bundles the features of @ToString, @EqualsAndHashCode, @Getter / @Setter and @RequiredArgsConstructor together.
 
 > ## Document
 ```
