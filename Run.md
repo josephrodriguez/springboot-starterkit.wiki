@@ -32,6 +32,12 @@ To run the application execute the command at root of the repository folder:
 mvn spring-boot:run
 ```
 
+In the same way you can use the Maven Wrapper plugin on the repository source code:
+
+```
+mvnw spring-boot:run
+```
+
 > ## **Docker**
 
 Download and run with Docker image from [Docker Hub](https://hub.docker.com/repository/docker/josephrodriguez/learning-spring-boot):
