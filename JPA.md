@@ -16,7 +16,8 @@ At this moment we have only this JPA entity model to persist on H2 database memo
 
 * @NoArgsConstructor
 * @AllArgsConstructor
-* @Builder
+* **@Builder**: This annotation produces complex builder APIs for our class.
+
 * @Data
 
 > ## Document
