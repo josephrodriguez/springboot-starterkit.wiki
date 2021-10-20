@@ -14,7 +14,20 @@ At this moment we have only this JPA entity model to persist on H2 database memo
 
 > ## Lombok Annotations
 
-* **@NoArgsConstructor**: Will generate a constructor with no parameters. If this is not possible (because of final fields), a compiler error will result instead.
+I have to say that when it comes to writing Java code, [Lombok](https://projectlombok.org/) is one of the best libraries you can have.
+
+Helps you to avoid all that boilerplate code with getters, setters, and constructors code on POJOs classes making your code more legible.
+
+Dependency configuration is declared on pom.xml file as follow:
+
+```
+<dependency> <groupId>org.projectlombok</groupId>
+    <artifactId>lombok</artifactId>
+  /
+<dependency>
+
+```
+`* *@NoArgsConstructor**: Will generate a constructor with no parameters. If this is not possible (because of final fields), a compiler error will result instead.
 
 * **@AllArgsConstructor**: Generates a constructor with one parameter for each field in your class. Fields marked with @NonNull result in null checks on those parameters.
 
