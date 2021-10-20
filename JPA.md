@@ -21,8 +21,9 @@ Helps you to avoid all that boilerplate code with getters, setters, and construc
 Dependency configuration is declared on pom.xml file as follow:
 
 ```
-<dependency> <groupId>org.projectlombok</groupId>
-    <artifactId>lombok</artifactId>
+<dependency> 
+  <groupId>org.projectlombok</groupId>
+  <artifactId>lombok</artifactId>
 </dependency>
 ```
 * **@NoArgsConstructor**: Will generate a constructor with no parameters. If this is not possible (because of final fields), a compiler error will result instead.
