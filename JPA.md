@@ -2,7 +2,8 @@ At this moment we have only this JPA entity model to persist on H2 database memo
 
 > ## JPA Annotations
 
-* @Entity
+* **@Entity**: Indicate that it is a JPA entity and should be mapped to a JPA database table. We must ensure a non-arguments constructor and primary key on POJO class.
+
 * @Table
 * @Id
 * @Column
