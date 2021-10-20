@@ -16,6 +16,22 @@ The setup configuration file can be found on `.run\LearningSpringBootApplication
 </component>
 ```
 
+> ## **Maven**
+You can download [Maven](https://maven.apache.org/) and install it according the installation guide steps [here](https://maven.apache.org/install.html). This is the information of Maven version used:
+
+```
+C:\> mvn --version
+
+Apache Maven 3.8.3 (ff8e977a158738155dc465c6a97ffaf31982d739)
+Default locale: en_US, platform encoding: Cp1252
+OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
+```
+
+To run the application execute the command at root of the repository folder:
+```
+mvn spring-boot:run
+```
+
 > ## **Docker**
 
 Download and run with Docker image from [Docker Hub](https://hub.docker.com/repository/docker/josephrodriguez/learning-spring-boot):
