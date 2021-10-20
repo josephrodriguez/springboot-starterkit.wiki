@@ -10,7 +10,8 @@ At this moment we have only this JPA entity model to persist on H2 database memo
 
 > ## Springframework Annotations
 
-* @DateTimeFormat
+* **@DateTimeFormat**: Declares that a field or method parameter should be formatted as a date or time.
+Supports formatting by style pattern, ISO date time pattern, or custom format pattern string. Can be applied to Date, Calendar, Long.
 
 > ## Lombok Annotations
 
