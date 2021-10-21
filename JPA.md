@@ -6,9 +6,12 @@ At this moment we have only this JPA entity model to persist on H2 database memo
 
 * **@Table**: This annotation specifies the primary table for the annotated entity. Let you specify the details of the table that will be used to persist the entity in the database. Provides four attributes, allowing you to override the name of the table, catalog, schema and enforce unique constraints on columns in the table. If no Table annotation is specified for an entity class, the default values apply.
 
-* **@Id**: 
-* @Column
-* @Temporal
+* **@Id**: Specifies the primary key of an entity. The field or property to which the Id annotation is applied should be one of the following types: any Java primitive type; any primitive wrapper type; _String_; _java.util.Date_; _java.sql.Date_; _java.math.BigDecimal_; _java.math.BigInteger_.
+The mapped column for the primary key of the entity is assumed to be the primary key of the primary table. If no Column annotation is specified, the primary key column name is assumed to be the name of the primary key property or field.
+
+* **@Column**: Is used to specify the mapped column for a persistent property or field. If no Column annotation is specified, the default values apply.
+
+* **@Temporal**: This annotation must be specified for persistent fields or properties of type _java.util.Date_ and _java.util.Calendar_. It may only be specified for fields or properties of these types. In JPA, _@Temporal_ annotation solves the one of the major issue of converting the date and time values from Java object to compatible database type and retrieving back to the application. The mapping between the Java 8 Date/Time classes and the SQL types is implicit, there is not need to specify the @Temporal annotation.
 
 > ## Springframework Annotations
 
