@@ -49,6 +49,7 @@ Document doc = Document.builder()
 
 * **@Data**: A convenient shortcut annotation that bundles the features of @ToString, @EqualsAndHashCode, @Getter / @Setter and @RequiredArgsConstructor together.
 
+
 > ## Entities
 
 There are the entitiy POJO classes used to persist on database. You can found them at this path `src\main\java\com\josephrodriguez\learning\springboot\data\entity`.
