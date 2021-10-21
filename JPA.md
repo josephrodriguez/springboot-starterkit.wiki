@@ -49,43 +49,8 @@ Document doc = Document.builder()
 
 * **@Data**: A convenient shortcut annotation that bundles the features of @ToString, @EqualsAndHashCode, @Getter / @Setter and @RequiredArgsConstructor together.
 
-> ## Document
-```
-@Entity
-@Table(name = "documents")
-@NoArgsConstructor
-@AllArgsConstructor
-@Builder
-@Data
-public class Document {
+> ## Entities
 
-    @Id
-    @Column(name = "code")
-    private String code;
+There are the entitiy POJO classes used to persist on database. You can found them at this path `src\main\java\com\josephrodriguez\learning\springboot\data\entity`.
 
-    @Column(name = "source")
-    private String source;
-
-    @Column(name = "code_list_code")
-    private String codeListCode;
-
-    @Column(name = "display_value")
-    private String displayValue;
-
-    @Column(name = "long_description")
-    private String longDescription;
-
-    @Column(name = "from_date")
-    @DateTimeFormat(pattern = "dd-MM-yyyy")
-    @Temporal(TemporalType.DATE)
-    private Date fromDate;
-
-    @Column(name = "to_date")
-    @DateTimeFormat(pattern = "dd-MM-yyyy")
-    @Temporal(TemporalType.DATE)
-    private Date toDate;
-
-    @Column(name = "sorting_priority")
-    private Integer sortingPriority;
-}
-```
+  * [Document](https://github.com/josephrodriguez/learning-spring-boot/blob/main/src/main/java/com/josephrodriguez/learning/springboot/data/entity/Document.java)
