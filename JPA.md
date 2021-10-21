@@ -36,7 +36,16 @@ Dependency configuration is declared on pom.xml file as follow:
 
 * **@AllArgsConstructor**: Generates a constructor with one parameter for each field in your class. Fields marked with @NonNull result in null checks on those parameters.
 
-* **@Builder**: This annotation produces complex builder APIs for our class.
+* **@Builder**: This annotation produces complex builder APIs for our class. Will allows you create class instances with the Builder pattern as follows:
+
+```
+Document doc = Document.builder()
+    .code("CODE1")
+    .codeListCode("ZBA00001")
+    .displayValue("Display value")
+    .longDescription("Description")
+    .build();
+```
 
 * **@Data**: A convenient shortcut annotation that bundles the features of @ToString, @EqualsAndHashCode, @Getter / @Setter and @RequiredArgsConstructor together.
 
