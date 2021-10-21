@@ -4,15 +4,16 @@ At this moment we have only this JPA entity model to persist on H2 database memo
 
 * **@Entity**: Indicate that it is a JPA entity and should be mapped to a JPA database table. We must ensure a non-arguments constructor and primary key on POJO class.
 
-* @Table
-* @Id
+* **@Table**: This annotation specifies the primary table for the annotated entity. Let you specify the details of the table that will be used to persist the entity in the database. Provides four attributes, allowing you to override the name of the table, catalog, schema and enforce unique constraints on columns in the table. If no Table annotation is specified for an entity class, the default values apply.
+
+* **@Id**: 
 * @Column
 * @Temporal
 
 > ## Springframework Annotations
 
 * **@DateTimeFormat**: Declares that a field or method parameter should be formatted as a date or time.
-Supports formatting by style pattern, ISO date time pattern, or custom format pattern string. Can be applied to Date, Calendar, Long.
+Supports formatting by style pattern, ISO date time pattern, or custom format pattern string. Can be applied to _Date_, _Calendar_, _Long_.
 
 > ## Lombok Annotations
 
