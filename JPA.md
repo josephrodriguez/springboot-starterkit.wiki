@@ -52,6 +52,6 @@ Document doc = Document.builder()
 
 > ## Entities
 
-There are the entitiy POJO classes used to persist on database. You can found them at this path `src\main\java\com\josephrodriguez\learning\springboot\data\entity`.
+There are the entitiy POJO classes used to persist on database.
 
   * [Document](https://github.com/josephrodriguez/learning-spring-boot/blob/main/src/main/java/com/josephrodriguez/learning/springboot/data/entity/Document.java)
