@@ -46,7 +46,7 @@ Default locale: en_US, platform encoding: Cp1252
 OS name: "windows 10", version: "10.0", arch: "amd64", family: "windows"
 ```
 
-Also the application can be run with Maven:
+Also, you can run the application with a Maven installed version:
 
 ```
 C:\root> mvn -version
