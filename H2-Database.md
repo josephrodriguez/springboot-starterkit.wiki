@@ -28,3 +28,14 @@ With this configuration we are using a volatile memory database, in case the app
 ```
 spring.datasource.url=jdbc:h2:file:./data/learning.spring.boot
 ```
+> ## Schema
+
+> ## H2 Console
+H2 Console allows access to the database through the browser. By default its use is disabled.
+
+```
+spring.h2.console.enabled=true
+spring.h2.console.path=/h2
+```
+
+The path is the relative path for the access to the console, in this case _/h2_.
