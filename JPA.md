@@ -60,8 +60,7 @@ There are the entitiy POJO classes used to persist on database.
 
 In order to access our data stored in our database we need to declare our interface that extends `JpaRepository <TEntity, TKey>`, where TEntity is the POCO class that represents our data and decorated with the **@Entity** annotation and TKey is the data type of our primary key. This class must use the **@Repository** annotation.
 
-This is the repository interface for Documents.
-
+The is the [DocumentRepository](https://github.com/josephrodriguez/learning-spring-boot/blob/main/src/main/java/com/josephrodriguez/learning/springboot/data/repository/DocumentRepository.java) repository interface to access the Document database table.
 
 ```
 @Repository
