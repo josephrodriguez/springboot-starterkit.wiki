@@ -12,3 +12,17 @@ EXPOSE 8080
 
 ENTRYPOINT ["java","-jar","app.jar"]
 ```
+
+> ## docker-compose.yml
+
+```
+version: "3.8"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+```
