@@ -40,7 +40,29 @@ mvnw spring-boot:run
 
 > ## **Docker**
 
-Download and run with Docker image from [Docker Hub](https://hub.docker.com/repository/docker/josephrodriguez/learning-spring-boot):
+As we analyze in this articule Docker multi-stage build for Spring Boot application this is the best solution that I found for this image building. Please let me know of any improvements!!!!!
+
+_Dockerfile:_
+
+```
+FROM openjdk:8-jdk-alpine as build
+COPY . /usr/app
+WORKDIR /usr/app
+RUN chmod +x mvnw && ./mvnw clean package
+
+FROM openjdk:8-jre-alpine
+COPY --from=build /usr/app/target/*.jar app.jar
+EXPOSE 8080
+
+ENTRYPOINT ["java","-jar","app.jar"]
+```
+We can build the application image with the command:
+
+```
+$ docker build -t josephrodriguez/learning-spring-boot -f ./Dockerfile .
+```
+
+Also you can download and run the Docker image from [Docker Hub](https://hub.docker.com/repository/docker/josephrodriguez/learning-spring-boot):
 
 ```
 docker run -p 8080:8080 josephrodriguez/learning-spring-boot
@@ -48,7 +70,22 @@ docker run -p 8080:8080 josephrodriguez/learning-spring-boot
 
 > ## **Docker compose**
 
+_docker-compose.yml:_
+
+```
+version: "3.8"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+```
+
 Execute the command to run the application:
+
 ```
 docker-compose up --build
 ```
