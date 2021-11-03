@@ -4,7 +4,7 @@
 * [H2 Configuration][h2]
 
 # Execution
-* [Intellij-IDEA][intellijidea]
+* [IntelliJ-IDEA][intellijidea]
 * [Maven][maven]
 * [Dockerfile][dockerfile]
 * [docker-compose][dockercompose]
