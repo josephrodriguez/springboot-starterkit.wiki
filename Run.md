@@ -48,11 +48,13 @@ docker run -p 8080:8080 josephrodriguez/learning-spring-boot
 
 > ## **Docker compose**
 
+Execute the command to run the application:
 ```
-docker-compose up
+docker-compose up --build
 ```
 
 > ## Log
+In any case you should see an output very similar to this:
 
 ```
   .   ____          _            __ _ _
