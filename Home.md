@@ -1,1 +1,1 @@
-Welcome to the learning-spring-boot wiki!
+When you start to learn a new technology, language or framework, it is always a bit difficult for us to apply the theoretical knowledge in practice. Once we begin to put everything in its place and see more clearly what we have read or studied, it is difficult to stop.
