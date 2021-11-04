@@ -2,7 +2,7 @@
 * [Environment][environment]
 * [JPA][jpa]
 * [H2 Configuration][h2]
-* [REST ednpoints][rest]
+* [REST endpoints][rest]
 
 # Execution
 * [IntelliJ-IDEA][intellijidea]
