@@ -35,7 +35,7 @@ $ mvn spring-boot:run
 In the same way you can use the Maven Wrapper plugin on the repository source code:
 
 ```
-mvnw spring-boot:run
+$ ./mvnw spring-boot:run
 ```
 
 > ## **Docker**
